@@ -92,8 +92,9 @@ pip install "monai[all]" -> to install MONAI and all related dependencies
 ---
 
 ## Examples of Expected Outputs for Metrics and Inference outputs
-![Inference Output](Example Output Images/Final_Metrics_Graphs.png)
-![Inference Output](Example Output Images/2d_inference_output.png)
+![Training Metrics](Example%20Output%20Images/Final_Metrics_Graphs.png)
+
+![Inference Output](Example%20Output%20Images/2d_Slice_Inference_Output.png)
 
 ## Expected Run Time
 
