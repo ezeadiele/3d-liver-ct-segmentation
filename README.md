@@ -74,10 +74,9 @@ pip install "monai[all]" -> to install MONAI and all related dependencies
 - Patch size: (192, 192, 64)  
 - Epochs: 150 (100 for SegResNet version)
 - Batch size: 1  
-- Loss: Dice + Cross Entropy  
+- Performance Metrics: Dice + Cross Entropy Loss and Dice Score
 - Optimizer: AdamW (lr=1e-4)
-- Scheduler: ReduceLROnPlateau  
-- Metric: Dice score  
+- Scheduler: ReduceLROnPlateau   
 - AMP + GradScaler + autocast: Enabled
 
 ---
