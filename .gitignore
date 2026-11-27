@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Dataset and run artefacts (large; never commit)
+data/
+outputs/
+Task03_Liver/
+Task03_Liver.tar
+*.pth
+*.tmp
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
