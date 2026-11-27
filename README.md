@@ -44,8 +44,8 @@ docs/
 Requires **Python 3.10+**. A CUDA GPU is strongly recommended.
 
 ```bash
-git clone <this-repo-url>
-cd Group1_617_Project
+git clone https://github.com/ezeadiele/3d-liver-ct-segmentation.git
+cd 3d-liver-ct-segmentation
 python -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
 
